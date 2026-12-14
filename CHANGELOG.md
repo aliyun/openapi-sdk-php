@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.8.2351 - 2026-12-14
+- Remove the default value for the `ReplicationFactor` parameter in the `ModifyDBInstanceSpec` API.
+
+
 ## 1.8.2350 - 2026-11-19
 - Generated 2022-01-01 for `quickbi-public`.
 

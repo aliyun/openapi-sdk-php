@@ -16,7 +16,7 @@ class Release
     /**
      * Version of the SDK
      */
-    const VERSION = '1.8.2350';
+    const VERSION = '1.8.2351';
 
     /**
      * @param Event $event
