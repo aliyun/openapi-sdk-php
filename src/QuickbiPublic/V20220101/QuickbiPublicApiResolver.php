@@ -113,6 +113,7 @@ use AlibabaCloud\Client\Resolver\ApiResolver;
  * @method QuerySmartqPermissionByCubeId querySmartqPermissionByCubeId(array $options = [])
  * @method QueryTicketInfo queryTicketInfo(array $options = [])
  * @method QueryUserByMobileAccount queryUserByMobileAccount(array $options = [])
+ * @method QueryUserCreditUsage queryUserCreditUsage(array $options = [])
  * @method QueryUserGroupListByParentId queryUserGroupListByParentId(array $options = [])
  * @method QueryUserGroupMember queryUserGroupMember(array $options = [])
  * @method QueryUserInfoByAccount queryUserInfoByAccount(array $options = [])
@@ -132,6 +133,7 @@ use AlibabaCloud\Client\Resolver\ApiResolver;
  * @method SetDataLevelPermissionExtraConfig setDataLevelPermissionExtraConfig(array $options = [])
  * @method SetDataLevelPermissionRuleConfig setDataLevelPermissionRuleConfig(array $options = [])
  * @method SetDataLevelPermissionWhiteList setDataLevelPermissionWhiteList(array $options = [])
+ * @method SetUserCreditLimit setUserCreditLimit(array $options = [])
  * @method SmartqAuthorize smartqAuthorize(array $options = [])
  * @method SmartqAuthTransfer smartqAuthTransfer(array $options = [])
  * @method SmartqQueryAbility smartqQueryAbility(array $options = [])
@@ -2042,6 +2044,27 @@ class QueryUserByMobileAccount extends Rpc
 /**
  * @method string getAccessPoint()
  * @method $this withAccessPoint($value)
+ * @method string getPageNum()
+ * @method $this withPageNum($value)
+ * @method string getPageSize()
+ * @method $this withPageSize($value)
+ * @method string getSignType()
+ * @method $this withSignType($value)
+ * @method string getUserGroupIds()
+ * @method $this withUserGroupIds($value)
+ * @method string getUserIds()
+ * @method $this withUserIds($value)
+ */
+class QueryUserCreditUsage extends Rpc
+{
+
+    /** @var string */
+    public $scheme = 'https';
+}
+
+/**
+ * @method string getAccessPoint()
+ * @method $this withAccessPoint($value)
  * @method string getSignType()
  * @method $this withSignType($value)
  * @method string getParentUserGroupId()
@@ -2326,6 +2349,25 @@ class SetDataLevelPermissionRuleConfig extends Rpc
  */
 class SetDataLevelPermissionWhiteList extends Rpc
 {
+}
+
+/**
+ * @method string getAccessPoint()
+ * @method $this withAccessPoint($value)
+ * @method string getSignType()
+ * @method $this withSignType($value)
+ * @method string getUserGroupIds()
+ * @method $this withUserGroupIds($value)
+ * @method string getUserIds()
+ * @method $this withUserIds($value)
+ * @method string getCreditLimit()
+ * @method $this withCreditLimit($value)
+ */
+class SetUserCreditLimit extends Rpc
+{
+
+    /** @var string */
+    public $scheme = 'https';
 }
 
 /**
