@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.8.2354 - 2026-12-21
+- Generated 2016-12-20 for `Promotion`.
+
+
 ## 1.8.2353 - 2026-12-17
 - Remove the default value for the `ReplicationFactor` parameter in the `ModifyDBInstanceSpec` API.
 

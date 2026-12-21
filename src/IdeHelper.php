@@ -232,6 +232,7 @@ namespace AlibabaCloud;
  * @method static Premiumpics\Premiumpics premiumpics()
  * @method static Privatelink\Privatelink privatelink()
  * @method static ProductCatalog\ProductCatalog productCatalog()
+ * @method static Promotion\Promotion promotion()
  * @method static Push\Push push()
  * @method static Pvtz\Pvtz pvtz()
  * @method static Qianzhou\Qianzhou qianzhou()
